@@ -22,7 +22,7 @@
   </a>
 </p>
 
-<h3>🎉 <a href="https://xuyicheng-zju.github.io/TARSphere/">TARSphere</a> has been accepted at ICLR 2027!</h3>
+<h3><a href="https://xuyicheng-zju.github.io/TARSphere/">TARSphere</a> accepted at ICLR 2027</h3>
 
 </div>
 

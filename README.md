@@ -22,6 +22,8 @@
   </a>
 </p>
 
+<h3>🎉 <a href="https://xuyicheng-zju.github.io/TARSphere/">TARSphere</a> has been accepted at ICLR 2027!</h3>
+
 </div>
 
 ---
@@ -48,8 +50,8 @@ I am a Ph.D. student in Control Science and Engineering at **Zhejiang University
 
 | Work | Venue / Date | Focus | Links |
 | :--- | :--- | :--- | :--- |
+| **TARSphere** | **ICLR 2027** | Full-stack framework & causal benchmark for long-horizon embodied agents in evolving physical/social worlds | [Paper](https://arxiv.org/abs/2610.30043) · [Code](https://github.com/xuyicheng-zju/TARSphere) · [Site](https://xuyicheng-zju.github.io/TARSphere/) |
 | **ReWeave** | arXiv · 2026.11 | Emergent physical task topologies for embodied harness optimization & cross-task meta-distillation | [Paper](https://arxiv.org/abs/2611.31053) · [Code](https://github.com/xuyicheng-zju/ReWeave) · [Site](https://xuyicheng-zju.github.io/ReWeave/) |
-| **TARSphere** | arXiv · 2026.10 | Full-stack framework & causal benchmark for long-horizon embodied agents in evolving physical/social worlds | [Paper](https://arxiv.org/abs/2610.30043) · [Code](https://github.com/xuyicheng-zju/TARSphere) · [Site](https://xuyicheng-zju.github.io/TARSphere/) |
 | **PAGE** | **IEEE TCSVT 2026** | Parts-aware training & consistency classifier guidance for co-speech gesture portrait video generation | [IEEE](https://ieeexplore.ieee.org/document/11717537) · [arXiv](https://arxiv.org/abs/2610.13301) · [Site](https://aigc-explorer.github.io/PAGE/) |
 | **UniICL** | arXiv · 2026.03 | Capability-oriented taxonomy, UniICL-760K corpus, and CAPM for unified multimodal in-context learning | [Paper](https://arxiv.org/abs/2603.24690) · [Code](https://github.com/xuyicheng-zju/UniICL) · [Model](https://huggingface.co/xuyicheng-zju/UniICL) · [Data](https://huggingface.co/datasets/xuyicheng-zju/UniICL-760K) |
 | **Optimization Survey** | arXiv · 2026.04 | Evolution of deep learning optimization methods & unified benchmark across 23 optimizers | [Paper](https://arxiv.org/abs/2604.12968) · [Code](https://github.com/APRIL-AIGC/awesome-optimizer) |
